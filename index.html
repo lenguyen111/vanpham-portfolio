@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <!-- ===== THÔNG TIN WEBSITE: Có thể sửa tiêu đề và mô tả tại đây ===== -->
+  <title>Portfolio Cá Nhân | Nhập môn CNS &amp; AI</title>
+  <meta content="Portfolio cá nhân giới thiệu quá trình học tập, các dự án kỹ năng số và phần tổng kết."
+    name="description" />
+  <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Hạt Particle nền -->
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <!-- Ánh sáng bám con trỏ -->
+  <div aria-hidden="true" class="cursor-glow"></div>
+  <div aria-hidden="true" class="cursor-dot"></div>
+  <!-- =======================================================
+       HEADER / MENU
+       ======================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container">
+      <nav aria-label="Điều hướng chính" class="navbar">
+        <a aria-label="Trở về phần giới thiệu" class="brand" href="#about">
+          <span aria-hidden="true" class="brand-mark">
+            <svg fill="none" viewbox="0 0 24 24">
+              <path d="M6 18.5V7.8c0-.8.5-1.5 1.3-1.8l4-1.5c.5-.2 1-.2 1.5 0l4 1.5c.7.3 1.2 1 1.2 1.8v10.7"
+                stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
+              <path d="M4 18.5h16M9 10h6M9 13.5h6" stroke="currentColor" stroke-linecap="round" stroke-width="1.8">
+              </path>
+            </svg>
+          </span>
+          <span class="brand-text">My Portfolio</span>
+        </a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a class="nav-link active" href="#about">Giới thiệu</a></li>
+          <li><a class="nav-link" href="#projects">Dự án</a></li>
+          <li><a class="nav-link" href="#summary">Tổng kết</a></li>
+        </ul>
+        <button aria-controls="navMenu" aria-expanded="false" aria-label="Mở menu" class="menu-toggle" id="menuToggle"
+          type="button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <!-- =====================================================
+         SECTION 1: GIỚI THIỆU
+         Thay các nội dung có chữ [PLACEHOLDER] bằng thông tin cá nhân
+         ===================================================== -->
+    <section class="section hero" id="about">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge reveal">
+              <span aria-hidden="true"></span>
+              Portfolio kỹ năng số
+            </div>
+            <h1 class="hero-title reveal" style="--delay: 80ms">
+              Xin chào, tôi là
+              <span class="highlight">Phạm Thái Vân</span>
+            </h1>
+            <p class="hero-description reveal" style="--delay: 150ms">
+              Tôi hiện là sinh viên ngành <strong>Ngôn ngữ Trung</strong>.
+              Tôi yêu thích <strong>Du lịch</strong> và <strong>Đồ họa</strong>, và luôn chủ động khám phá các
+              công cụ số phục vụ học tập, sáng tạo và phát triển bản thân.
+            </p>
+            <div class="hero-actions reveal" style="--delay: 220ms">
+              <a class="button button-primary" href="#projects">
+                Xem các dự án
+                <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+                  <path d="M5 12h14M14 7l5 5-5 5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="2"></path>
+                </svg>
+              </a>
+              <a class="button button-secondary" href="#summary">
+                Đọc phần tổng kết
+              </a>
+            </div>
+            <div class="hero-meta reveal" style="--delay: 290ms">
+              <span class="meta-pill">
+                <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+                  <path d="M4 19V8l8-4 8 4v11M8 21v-7h8v7M3 21h18" stroke="currentColor" stroke-linecap="round"
+                    stroke-linejoin="round" stroke-width="1.8"></path>
+                </svg>
+                Đại học Ngoại ngữ - ĐHQGHN
+              </span>
+              <span class="meta-pill">
+                <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+                  <path d="M12 21s7-4.5 7-11A7 7 0 1 0 5 10c0 6.5 7 11 7 11Z" stroke="currentColor" stroke-width="1.8">
+                  </path>
+                  <circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.8"></circle>
+                </svg>
+                Hà Nội
+              </span>
+            </div>
+          </div>
+          <aside class="profile-card glass-card reveal" style="--delay: 180ms">
+            <div class="profile-avatar-wrapper">
+              <div class="profile-avatar">
+                <img alt="Ảnh đại diện" src="assets/a.jpg" />
+              </div>
+              <!-- Các băng rôn trang trí quanh avatar -->
+              <div class="ribbon ribbon-1">
+                <span>✨ Du lịch</span>
+              </div>
+              <div class="ribbon ribbon-2">
+                <span>🎨 Đồ họa</span>
+              </div>
+              <div class="ribbon ribbon-3">
+                <span>🌏 Ngôn ngữ Trung</span>
+              </div>
+              <div class="ribbon ribbon-4">
+                <span>💡 Sáng tạo</span>
+              </div>
+              <!-- Các hình trang trí nổi -->
+              <div class="float-shape float-shape-1"></div>
+              <div class="float-shape float-shape-2"></div>
+              <div class="float-shape float-shape-3"></div>
+            </div>
+            <div class="profile-details">
+              <h2 class="profile-name">Phạm Thái Vân</h2>
+              <p class="profile-major">Sinh viên ngành Ngôn ngữ Trung</p>
+            </div>
+          </aside>
+        </div>
+        <!-- Thông tin giới thiệu chi tiết -->
+        <div class="about-content">
+          <article class="about-card glass-card reveal">
+            <span class="section-kicker">Thông tin cá nhân</span>
+            <h3>Một vài điều về tôi</h3>
+            <p>
+              Tôi mong muốn xây dựng nền tảng kiến thức vững chắc, chủ động
+              ứng dụng công nghệ vào học tập và từng bước phát triển những kỹ
+              năng cần thiết cho định hướng nghề nghiệp trong tương lai.
+            </p>
+            <ul class="personal-list">
+              <li>
+                <span aria-hidden="true" class="list-icon">
+                  <svg fill="none" viewbox="0 0 24 24">
+                    <path d="M12 3 3 8l9 5 9-5-9-5ZM6 10.5V16l6 3 6-3v-5.5" stroke="currentColor"
+                      stroke-linejoin="round" stroke-width="1.8"></path>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Mục tiêu học tập</strong>
+                  <span>Tôi mong muốn xây dựng nền tảng kiến thức vững chắc về ngành Ngôn ngữ Trung, nâng cao khả năng
+                    nghe, nói, đọc, viết và vận dụng tiếng Trung hiệu quả trong học tập cũng như giao tiếp thực tế. Bên
+                    cạnh đó, tôi chú trọng phát triển kỹ năng tìm kiếm, chọn lọc và xử lý thông tin, sử dụng công nghệ
+                    và trí tuệ nhân tạo một cách có trách nhiệm để hỗ trợ quá trình học tập. Tôi cũng đặt mục tiêu rèn
+                    luyện tư duy sáng tạo, kỹ năng làm việc nhóm và khả năng tự học nhằm từng bước hoàn thiện bản thân,
+                    đáp ứng tốt yêu cầu nghề nghiệp trong tương lai.</span>
+                </div>
+              </li>
+              <li>
+                <span aria-hidden="true" class="list-icon">
+                  <svg fill="none" viewbox="0 0 24 24">
+                    <path d="M4 19V9m8 10V5m8 14v-7" stroke="currentColor" stroke-linecap="round" stroke-width="1.8">
+                    </path>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Định hướng phát triển</strong>
+                  <span>Trong thời gian tới, tôi định hướng tiếp tục nâng cao năng lực tiếng Trung, đặc biệt là kỹ năng
+                    giao tiếp, biên dịch và sử dụng ngôn ngữ trong môi trường thực tế. Đồng thời, tôi muốn phát triển
+                    thêm kỹ năng công nghệ, thiết kế nội dung số và ứng dụng trí tuệ nhân tạo vào học tập, công việc.
+                    Tôi cũng sẽ tích cực tham gia các hoạt động trải nghiệm, làm việc nhóm và giao lưu văn hóa để mở
+                    rộng kiến thức, rèn luyện sự tự tin và từng bước hướng tới công việc phù hợp với chuyên ngành trong
+                    tương lai.</span>
+                </div>
+              </li>
+              <li>
+                <span aria-hidden="true" class="list-icon">
+                  <svg fill="none" viewbox="0 0 24 24">
+                    <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z" stroke="currentColor" stroke-width="1.8"></path>
+                    <path d="m8.5 12 2.2 2.2 4.8-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                      stroke-width="1.8"></path>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Sở thích</strong>
+                  <span>Đọc sách, xem phim, nghe nhạc, du lịch, trải nghiệm ẩm thực</span>
+                </div>
+              </li>
+            </ul>
+          </article>
+          <article class="about-card glass-card reveal" style="--delay: 100ms">
+            <span class="section-kicker">Mục tiêu Portfolio</span>
+            <h3>Tôi xây dựng Portfolio này để</h3>
+            <p>
+              Hệ thống hóa các sản phẩm và bài tập đã hoàn thành trong quá trình học tập, đồng thời thể hiện những kiến
+              thức, kỹ năng số và kinh nghiệm mà tôi đã tích lũy. Portfolio cũng giúp tôi theo dõi sự tiến bộ của bản
+              thân, nhận ra những điểm mạnh và nội dung cần cải thiện. Bên cạnh đó, đây còn là công cụ để tôi giới thiệu
+              năng lực, chia sẻ kết quả học tập với giảng viên, bạn bè và phục vụ cho định hướng nghề nghiệp trong tương
+              lai.
+            </p>
+            <div class="goal-grid">
+              <div class="goal-item">
+                <span class="goal-number">01</span>
+                <h4>Thể hiện kỹ năng số</h4>
+                <p>Trình bày những kiến thức và kỹ năng số đã được học qua từng bài tập.</p>
+              </div>
+              <div class="goal-item">
+                <span class="goal-number">02</span>
+                <h4>Lưu trữ sản phẩm</h4>
+                <p>Tập hợp tài liệu để dễ dàng tìm kiếm, truy cập và sử dụng lại.</p>
+              </div>
+              <div class="goal-item">
+                <span class="goal-number">03</span>
+                <h4>Chia sẻ thuận tiện</h4>
+                <p>Giới thiệu kết quả học tập đến giảng viên, bạn bè và người quan tâm.</p>
+              </div>
+              <div class="goal-item">
+                <span class="goal-number">04</span>
+                <h4>Theo dõi tiến bộ</h4>
+                <p>Nhìn lại quá trình phát triển, các điểm mạnh và nội dung cần cải thiện.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- =====================================================
+         SECTION 2: DỰ ÁN
+         Cách đổi link:
+         - href="assets/bai-1.pdf"
+         - href="https://drive.google.com/..."
+         - href="https://www.youtube.com/..."
+         ===================================================== -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker reveal">Danh mục bài tập</span>
+          <h2 class="section-title reveal" style="--delay: 60ms">
+            Các dự án đã thực hiện
+          </h2>
+          <p class="section-description reveal" style="--delay: 120ms">Sáu dự án dưới đây ghi lại quá trình thực hành kỹ
+            năng số và ứng dụng trí tuệ nhân tạo qua từng tuần học. Nhấn “Xem sản phẩm PDF” để mở trực tiếp bài làm
+            tương ứng.</p>
+        </header>
+        <div class="projects-toolbar reveal">
+          <p class="project-count">
+            Hiển thị <strong>06</strong> bài tập trong học phần
+          </p>
+        </div>
+        <div class="projects-grid">
+          <!-- ===== DỰ ÁN 1 ===== -->
+          <article class="project-card glass-card reveal">
+            <div class="project-top">
+              <span class="project-number">01</span>
+              <span class="project-tag">Tuần 1</span>
+            </div>
+            <h3 class="project-title">Bài 1: Thực hành cài đặt phần mềm và kết nối thiết bị trên Windows</h3>
+            <div class="project-info">
+              <div class="project-info-block">
+                <h4>Mục tiêu bài tập</h4>
+                <p>Thực hành các thao tác cơ bản trên hệ điều hành Windows, bao gồm cài đặt và gỡ bỏ phần mềm, kết nối
+                  mạng Wi-Fi, quản lý thiết bị Bluetooth và làm quen với việc tổ chức tệp trên máy tính.</p>
+              </div>
+              <div class="project-info-block">
+                <h4>Tóm tắt quá trình thực hiện</h4>
+                <p>Tôi đã tải và cài đặt VLC Media Player, kiểm tra phần mềm sau khi cài, thực hiện quy trình gỡ bỏ, kết
+                  nối máy tính với mạng Wi-Fi, truy cập mục Bluetooth &amp; devices và hoàn thành các yêu cầu thao tác
+                  tệp. Toàn bộ quá trình được ghi lại bằng hình ảnh minh chứng theo từng bước.</p>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a class="button button-primary" data-file-name="Bài 1" href="assets/bai1.pdf" rel="noopener noreferrer"
+                target="_blank">Xem sản phẩm PDF <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+                  <path d="M14 4h6v6M20 4l-9 9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="1.9"></path>
+                  <path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4" stroke="currentColor"
+                    stroke-linecap="round" stroke-width="1.9"></path>
+                </svg></a>
+            </div>
+          </article>
+          <!-- ===== DỰ ÁN 2 ===== -->
+          <article class="project-card glass-card reveal" style="--delay: 80ms">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <span class="project-tag">Tuần 2</span>
+            </div>
+            <h3 class="project-title">Bài 2: Xây dựng kế hoạch giảng dạy tiếng Trung cá nhân hóa HSK 4</h3>
+            <div class="project-info">
+              <div class="project-info-block">
+                <h4>Mục tiêu bài tập</h4>
+                <p>Thiết kế lộ trình học HSK 4 phù hợp với học viên trình độ HSK 3 nâng cao, hướng tới làm chủ 600 từ
+                  vựng mới, các cấu trúc ngữ pháp cốt lõi và nâng cao phản xạ giao tiếp tiếng Trung.</p>
+              </div>
+              <div class="project-info-block">
+                <h4>Tóm tắt quá trình thực hiện</h4>
+                <p>Tôi chia lộ trình thành bốn nhóm chủ đề trong tám tuần, kết hợp từ vựng, ngữ pháp và kỹ năng đầu ra.
+                  Kế hoạch áp dụng Blended Learning cùng ChatGPT và Gemini để cá nhân hóa học liệu, luyện phát âm, tạo
+                  bài tập bổ trợ; đồng thời xây dựng một bài giảng mẫu về “Mục tiêu cuộc sống” và hệ thống KPI đánh giá
+                  tiến bộ.</p>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a class="button button-primary" data-file-name="Bài 2" href="assets/bai2.pdf" rel="noopener noreferrer"
+                target="_blank">Xem sản phẩm PDF <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+                  <path d="M14 4h6v6M20 4l-9 9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="1.9"></path>
+                  <path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4" stroke="currentColor"
+                    stroke-linecap="round" stroke-width="1.9"></path>
+                </svg></a>
+            </div>
+          </article>
+          <!-- ===== DỰ ÁN 3 ===== -->
+          <article class="project-card glass-card reveal">
+            <div class="project-top">
+              <span class="project-number">03</span>
+              <span class="project-tag">Tuần 3</span>
+            </div>
+            <h3 class="project-title">Bài 3: Thực hành thiết kế Prompt hiệu quả với trí tuệ nhân tạo</h3>
+            <div class="project-info">
+              <div class="project-info-block">
+                <h4>Mục tiêu bài tập</h4>
+                <p>Rèn luyện kỹ năng viết câu lệnh rõ ràng, có vai trò, bối cảnh, phạm vi và định dạng đầu ra cụ thể để
+                  khai thác AI hiệu quả, chính xác và phù hợp với từng nhiệm vụ học tập.</p>
+              </div>
+              <div class="project-info-block">
+                <h4>Tóm tắt quá trình thực hiện</h4>
+                <p>Tôi xây dựng và so sánh ba cấp độ prompt cho các tác vụ tóm tắt tài liệu, giải thích trí tuệ cảm xúc
+                  và tạo bài tập câu bị động. Sau khi thử nghiệm với ChatGPT, tôi đánh giá chất lượng từng kết quả và
+                  rút ra các nguyên tắc: xác định vai trò, cung cấp ngữ cảnh, quy định cấu trúc đầu ra và chia yêu cầu
+                  thành từng bước.</p>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a class="button button-primary" data-file-name="Bài 3" href="assets/bai3.pdf" rel="noopener noreferrer"
+                target="_blank">Xem sản phẩm PDF <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+                  <path d="M14 4h6v6M20 4l-9 9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="1.9"></path>
+                  <path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4" stroke="currentColor"
+                    stroke-linecap="round" stroke-width="1.9"></path>
+                </svg></a>
+            </div>
+          </article>
+          <!-- ===== DỰ ÁN 4 ===== -->
+          <article class="project-card glass-card reveal" style="--delay: 80ms">
+            <div class="project-top">
+              <span class="project-number">04</span>
+              <span class="project-tag">Tuần 4</span>
+            </div>
+            <h3 class="project-title">Bài 4: Ứng dụng công cụ hợp tác trực tuyến trong dự án nhóm</h3>
+            <div class="project-info">
+              <div class="project-info-block">
+                <h4>Mục tiêu bài tập</h4>
+                <p>Phát triển khả năng quản lý tiến độ, cộng tác theo thời gian thực, chia sẻ tài nguyên và phối hợp
+                  công việc nhóm hiệu quả trong môi trường số.</p>
+              </div>
+              <div class="project-info-block">
+                <h4>Tóm tắt quá trình thực hiện</h4>
+                <p>Trong dự án nhóm, tôi sử dụng Trello theo mô hình Kanban để phân rã nhiệm vụ và theo dõi thời hạn;
+                  Google Docs để soạn thảo, nhận xét và chỉnh sửa nội dung; Google Drive để tổ chức thư mục và phân
+                  quyền tài liệu. Tôi đồng thời đánh giá ưu, nhược điểm của từng công cụ và tổng kết đóng góp cá nhân
+                  trong quá trình thực hiện.</p>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a class="button button-primary" data-file-name="Bài 4" href="assets/bai4.pdf" rel="noopener noreferrer"
+                target="_blank">Xem sản phẩm PDF <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+                  <path d="M14 4h6v6M20 4l-9 9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="1.9"></path>
+                  <path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4" stroke="currentColor"
+                    stroke-linecap="round" stroke-width="1.9"></path>
+                </svg></a>
+            </div>
+          </article>
+          <!-- ===== DỰ ÁN 5 ===== -->
+          <article class="project-card glass-card reveal">
+            <div class="project-top">
+              <span class="project-number">05</span>
+              <span class="project-tag">Tuần 5</span>
+            </div>
+            <h3 class="project-title">Bài 5: Ứng dụng AI tạo sinh trong sáng tạo Infographic</h3>
+            <div class="project-info">
+              <div class="project-info-block">
+                <h4>Mục tiêu bài tập</h4>
+                <p>Vận dụng các công cụ AI tạo sinh để thiết kế Infographic “Năng lượng xanh cho tương lai”, góp phần
+                  nâng cao nhận thức về năng lượng tái tạo và mục tiêu phát thải ròng bằng 0 vào năm 2050.</p>
+              </div>
+              <div class="project-info-block">
+                <h4>Tóm tắt quá trình thực hiện</h4>
+                <p>Tôi dùng Gemini để nghiên cứu và xây dựng cấu trúc nội dung; Bing Image Creator và Midjourney để tạo
+                  hình ảnh, biểu tượng; Canva AI và Adobe Firefly để dàn trang và mở rộng hình ảnh. Sau đó, tôi kiểm
+                  chứng số liệu, chỉnh lại ngôn ngữ, phông chữ, khoảng trắng và phân cấp thị giác để hoàn thiện sản
+                  phẩm, đồng thời phân tích vai trò, hạn chế và vấn đề bản quyền của AI.</p>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a class="button button-primary" data-file-name="Bài 5" href="assets/bai5.pdf" rel="noopener noreferrer"
+                target="_blank">Xem sản phẩm PDF <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+                  <path d="M14 4h6v6M20 4l-9 9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="1.9"></path>
+                  <path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4" stroke="currentColor"
+                    stroke-linecap="round" stroke-width="1.9"></path>
+                </svg></a>
+            </div>
+          </article>
+          <!-- ===== DỰ ÁN 6 ===== -->
+          <article class="project-card glass-card reveal" style="--delay: 80ms">
+            <div class="project-top">
+              <span class="project-number">06</span>
+              <span class="project-tag">Tuần 6</span>
+            </div>
+            <h3 class="project-title">Bài 6: Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</h3>
+            <div class="project-info">
+              <div class="project-info-block">
+                <h4>Mục tiêu bài tập</h4>
+                <p>Nâng cao nhận thức về tính minh bạch, liêm chính học thuật, trách nhiệm kiểm chứng thông tin, quyền
+                  sở hữu trí tuệ và bảo mật dữ liệu khi sử dụng trí tuệ nhân tạo.</p>
+              </div>
+              <div class="project-info-block">
+                <h4>Tóm tắt quá trình thực hiện</h4>
+                <p>Tôi tìm hiểu định hướng sử dụng AI trong môi trường đại học, dùng AI hỗ trợ lập đề cương nghiên cứu
+                  về phong tục ăn cháo se tại làng Hạ Mỗ, sau đó kiểm tra và loại bỏ các nguồn không tồn tại, bổ sung dữ
+                  liệu thực tế và khai báo phạm vi sử dụng AI. Từ đó, tôi xây dựng sáu nguyên tắc cá nhân cùng bảng phân
+                  biệt hành động đúng và hành động cần tránh.</p>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a class="button button-primary" data-file-name="Bài 6" href="assets/bai6.pdf" rel="noopener noreferrer"
+                target="_blank">Xem sản phẩm PDF <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+                  <path d="M14 4h6v6M20 4l-9 9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="1.9"></path>
+                  <path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4" stroke="currentColor"
+                    stroke-linecap="round" stroke-width="1.9"></path>
+                </svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- =====================================================
+         SECTION 3: TỔNG KẾT
+         Thay các đoạn placeholder bằng cảm nhận thực tế
+         ===================================================== -->
+    <section class="section" id="summary">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker reveal">Nhìn lại hành trình</span>
+          <h2 class="section-title reveal" style="--delay: 60ms">
+            Tổng kết và cảm nhận
+          </h2>
+          <p class="section-description reveal" style="--delay: 120ms">
+            Đây là nơi tôi nhìn lại quá trình xây dựng Portfolio, những kỹ
+            năng đã tiến bộ và những thử thách giúp tôi trưởng thành hơn.
+          </p>
+        </header>
+        <div class="summary-layout">
+          <article class="summary-main glass-card reveal">
+            <div aria-hidden="true" class="quote-mark">“</div>
+            <h3>Trải nghiệm trong quá trình thực hiện</h3>
+            <p>Quá trình xây dựng Portfolio giúp tôi hệ thống lại toàn bộ sản phẩm trong học phần, từ các thao tác máy
+              tính cơ bản đến việc thiết kế bài giảng, viết prompt, cộng tác trực tuyến và ứng dụng AI trong sáng tạo
+              nội dung. Khi sắp xếp từng bài theo mục tiêu và quy trình thực hiện, tôi nhận thấy rõ hơn sự tiến bộ của
+              bản thân qua từng tuần.</p>
+            <p>Tôi đã chủ động chọn lọc nội dung, chuẩn hóa tên tài liệu và trình bày các sản phẩm dưới dạng số để thuận
+              tiện truy cập. Portfolio không chỉ là nơi lưu trữ bài tập mà còn thể hiện khả năng tổ chức thông tin, tư
+              duy phản biện và sử dụng công nghệ có trách nhiệm trong học tập.</p>
+          </article>
+          <div class="summary-stack">
+            <article class="summary-item glass-card reveal" style="--delay: 80ms">
+              <div class="summary-item-header">
+                <span aria-hidden="true" class="summary-icon">
+                  <svg fill="none" viewbox="0 0 24 24">
+                    <path d="M12 3 4 7v5c0 4.7 3.1 7.7 8 9 4.9-1.3 8-4.3 8-9V7l-8-4Z" stroke="currentColor"
+                      stroke-linejoin="round" stroke-width="1.8"></path>
+                    <path d="m8.5 12 2.1 2.1 4.9-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                      stroke-width="1.8"></path>
+                  </svg>
+                </span>
+                <h4>Kiến thức và kỹ năng quan trọng</h4>
+              </div>
+              <p>Tôi đã rèn luyện kỹ năng thao tác trên máy tính, thiết kế kế hoạch học tập, viết prompt có cấu trúc,
+                quản lý công việc nhóm, kiểm chứng thông tin và sử dụng các công cụ AI để hỗ trợ sáng tạo.</p>
+            </article>
+            <article class="summary-item glass-card reveal" style="--delay: 140ms">
+              <div class="summary-item-header">
+                <span aria-hidden="true" class="summary-icon">
+                  <svg fill="none" viewbox="0 0 24 24">
+                    <path d="M12 3 14.4 8l5.6.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.6-.8L12 3Z"
+                      stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path>
+                  </svg>
+                </span>
+                <h4>Điểm tâm đắc nhất</h4>
+              </div>
+              <p>Bài tập về thiết kế Infographic “Năng lượng xanh cho tương lai” là sản phẩm tôi tâm đắc nhất vì kết hợp
+                được nghiên cứu nội dung, tạo hình ảnh, thiết kế trực quan và khả năng kiểm soát chất lượng đầu ra của
+                AI.</p>
+            </article>
+            <article class="summary-item glass-card reveal" style="--delay: 200ms">
+              <div class="summary-item-header">
+                <span aria-hidden="true" class="summary-icon">
+                  <svg fill="none" viewbox="0 0 24 24">
+                    <path
+                      d="M12 8v5m0 4h.01M10.2 4.6 2.9 17.2A2 2 0 0 0 4.6 20h14.8a2 2 0 0 0 1.7-2.8L13.8 4.6a2 2 0 0 0-3.6 0Z"
+                      stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+                  </svg>
+                </span>
+                <h4>Thách thức đã gặp</h4>
+              </div>
+              <p>Khó khăn lớn nhất là chọn lọc lượng thông tin phù hợp, xử lý lỗi phông chữ và bố cục, đồng thời kiểm
+                tra độ chính xác của nội dung do AI đề xuất. Tôi khắc phục bằng cách chia nhiệm vụ thành từng bước, đối
+                chiếu nguồn và chỉnh sửa thủ công trước khi hoàn thiện.</p>
+            </article>
+          </div>
+        </div>
+        <article class="skills-panel glass-card reveal">
+          <h3>Kỹ năng tôi đã rèn luyện</h3>
+          <ul class="skills-list">
+            <li class="skill-chip">Tìm kiếm thông tin</li>
+            <li class="skill-chip">Đánh giá nguồn</li>
+            <li class="skill-chip">Tư duy phản biện</li>
+            <li class="skill-chip">Làm việc nhóm</li>
+            <li class="skill-chip">Sáng tạo nội dung số</li>
+            <li class="skill-chip">Trình bày trực quan</li>
+            <li class="skill-chip">An toàn dữ liệu</li>
+            <li class="skill-chip">Liêm chính học thuật</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+  <!-- =======================================================
+       FOOTER
+       ======================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear"></span> Phạm Thái Vân. Portfolio kỹ năng số.</p>
+      <a class="back-to-top" href="#about">
+        Lên đầu trang
+        <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+          <path d="m7 14 5-5 5 5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+          </path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+  <!-- Thông báo khi nút sản phẩm chưa được gắn đường dẫn -->
+  <div aria-live="polite" class="toast" id="toast" role="status"></div>
+  <!-- PDF Preview Modal -->
+  <div id="pdfModal" class="pdf-modal" aria-hidden="true">
+    <div class="pdf-modal-backdrop" data-close-modal></div>
+    <div class="pdf-modal-content">
+      <div class="pdf-modal-header">
+        <h3 id="pdfModalTitle" class="pdf-modal-title">Xem Sản Phẩm</h3>
+        <div class="pdf-modal-actions">
+          <a id="pdfDownloadBtn" href="#" download class="pdf-modal-action-btn" aria-label="Tải xuống"
+            title="Tải file PDF">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+          </a>
+          <button type="button" class="pdf-modal-action-btn close-btn" data-close-modal aria-label="Đóng" title="Đóng">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="pdf-modal-body">
+        <iframe id="pdfIframe" src="" title="PDF Preview" frameborder="0"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
